@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "repository": "zmjde/iptv-player",
+  "upstream": "cqshushu/iptv-player",
+  "upstream_branch": "main",
+  "target_branch": "main",
+  "cadence": "每月 4 次（1/8/15/22 日，UTC 03 点档）",
+  "policy": "additive-only; never delete; upstream-unavailable = no-op",
+  "last_check_utc": "2026-12-04T08:20:46+00:00",
+  "last_upstream_sha": "d15ddab4f396741554f27c9f175b85e7b0fce9a8",
+  "last_sync_utc": "2026-12-04T08:20:46+00:00"
+}
